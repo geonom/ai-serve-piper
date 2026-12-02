@@ -27,7 +27,7 @@ Then download a voice in the dashboard (*Compute & models → Downloads*) or the
 Every file is pinned by size and sha256 at one commit of
 [rhasspy/piper-voices](https://huggingface.co/rhasspy/piper-voices) and checked while downloading. Piper has many more
 voices; these are the ones whose training data has a clear license. No cloning, no style instructions – for that, use
-an engine of tts-serve. Tried on Linux (x86_64); a Mac and a Raspberry Pi are expected to work but untried.
+an engine of tts-serve. Tried on Linux (x86_64) and an Apple Silicon Mac (~1 s per sentence); a Raspberry Pi is expected to work but untried.
 
 ## Licenses
 
