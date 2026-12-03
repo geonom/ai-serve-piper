@@ -4,3 +4,4 @@ voices/
 logs/
 __pycache__/
 .pytest_cache/
+.ai-serve-core/
