@@ -28,7 +28,14 @@ Or from ai-serve's dashboard (*Compute & models → Plugins → Speech (Piper) �
 Every file is pinned by size and sha256 at one commit of
 [rhasspy/piper-voices](https://huggingface.co/rhasspy/piper-voices) and checked while downloading. Piper has many more
 voices; these are the ones whose training data has a clear license. No cloning, no style instructions – for that, use
-an engine of tts-serve. Tried on Linux (x86_64) and an Apple Silicon Mac (~1 s per sentence); a Raspberry Pi is expected to work but untried.
+an engine of tts-serve.
+
+## Status
+
+- **Linux (x86_64):** from a fresh copy with `plugin add`, a voice downloaded through ai-serve's dashboard, speech
+  through `/v1/audio/speech`.
+- **Mac (Apple Silicon):** through the setup offer and with `plugin add`: ~1 s per sentence.
+- **Not tried:** a Raspberry Pi (expected to work).
 
 ## Licenses
 
