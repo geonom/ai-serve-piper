@@ -37,6 +37,13 @@ an engine of tts-serve.
 - **Mac (Apple Silicon):** through the setup offer and with `plugin add`: ~1 s per sentence.
 - **Not tried:** a Raspberry Pi (expected to work).
 
+## Example
+
+Made on 2026-12-06 through ai-serve's gateway on a Linux machine. Kernweiß, a vegan cheesecake bakery, is made up (it is the company in the tasks of ai-serve's benchmark). Times are from request to answer, loading the model included where it wasn't loaded yet.
+
+`de_DE-thorsten-medium` (CC0): *"Guten Morgen, hier ist Kernweiß! Heute frisch aus dem Ofen: Zitrone-Mohn und
+Blaubeere."* (2.1 s): [tts-piper.mp3](docs/examples/tts-piper.mp3)
+
 ## Licenses
 
 This plugin's code: **MIT** (`LICENSE`) – copy it freely, also into plugins under other licenses. **Piper** itself is
