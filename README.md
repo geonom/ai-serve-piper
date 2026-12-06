@@ -42,7 +42,11 @@ an engine of tts-serve.
 Made on 2026-12-06 through ai-serve's gateway on a Linux machine. Kernweiß, a vegan cheesecake bakery, is made up (it is the company in the tasks of ai-serve's benchmark). Times are from request to answer, loading the model included where it wasn't loaded yet.
 
 `de_DE-thorsten-medium` (CC0): *"Guten Morgen, hier ist Kernweiß! Heute frisch aus dem Ofen: Zitrone-Mohn und
-Blaubeere."* (2.1 s): [tts-piper.mp3](docs/examples/tts-piper.mp3)
+Blaubeere."* (2.1 s):
+
+https://github.com/user-attachments/assets/e8326cde-d4c7-4127-aa84-48006352c772
+
+(as audio: [tts-piper.mp3](docs/examples/tts-piper.mp3))
 
 ## Licenses
 
