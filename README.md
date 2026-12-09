@@ -10,7 +10,7 @@ complete example of an ai-serve plugin** you can copy to build your own (MIT).
 ./ai-serve restart
 ```
 
-Or from ai-serve's dashboard (*Compute & models → Plugins → Speech (Piper) → Install*), or with the setup offer
+Or from ai-serve's dashboard (*Apps & Services → Plugins → Speech (Piper) → Install*), or with the setup offer
 (`./ai-serve setup --offers tts-piper`). Then download a voice in the dashboard (*Compute & models → Downloads*) or the Playground (*Speech*), or right away:
 `plugins/ai-serve-piper/setup.sh --voices de_DE-thorsten-medium,en_US-ljspeech-medium`. Piper shows up as the engine
 `piper` everywhere ai-serve offers speech – the Playground, `/api/tts/generate`, and OpenAI's `/v1/audio/speech`
