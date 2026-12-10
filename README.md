@@ -1,7 +1,7 @@
 # ai-serve-piper
 
-Fast speech output on the CPU with [Piper](https://github.com/OHF-Voice/piper1-gpl) for
-[ai-serve](https://github.com/geonom/ai-serve) – no GPU needed, runs on Linux, a Mac or a Raspberry Pi – **and a small,
+Speech output on the CPU with [Piper](https://github.com/OHF-Voice/piper1-gpl) for
+[ai-serve](https://github.com/geonom/ai-serve) – no GPU needed; run on Linux and a Mac, a Raspberry Pi not tried yet – **and a small,
 complete example of an ai-serve plugin** you can copy to build your own (MIT).
 
 ```bash
